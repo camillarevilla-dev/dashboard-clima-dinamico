@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clima Dinâmico • Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="clear-day">
+  <!-- Camada para partículas de chuva / neve -->
+  <canvas id="weatherCanvas"></canvas>
+
+  <main class="dashboard">
+    <form class="search-box" id="searchForm">
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="Digite uma cidade (ex: São Paulo, Tóquio, Londres)..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Buscar</button>
+    </form>
+
+    <div id="statusMessage" class="status-msg hidden"></div>
+
+    <section class="weather-card" id="weatherCard">
+      <div class="location-header">
+        <div>
+          <h1 id="cityName">São Paulo</h1>
+          <p id="countryName">Brasil</p>
+        </div>
+        <span class="badge" id="weatherBadge">Céu Limpo</span>
+      </div>
+
+      <div class="temp-display">
+        <span class="weather-icon" id="weatherIcon">☀️</span>
+        <div class="temp-value">
+          <span id="temperature">--</span><small>°C</small>
+        </div>
+      </div>
+
+      <div class="details-grid">
+        <div class="detail-item">
+          <span class="label">Sensação Térmica</span>
+          <strong id="apparentTemp">-- °C</strong>
+        </div>
+        <div class="detail-item">
+          <span class="label">Umidade</span>
+          <strong id="humidity">--%</strong>
+        </div>
+        <div class="detail-item">
+          <span class="label">Vento</span>
+          <strong id="windSpeed">-- km/h</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
